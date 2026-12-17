@@ -1,0 +1,7 @@
+:HL["/tri-el-influence-v2/_next/static/chunks/1rc8_pnvr6tb5.css","style"]
+:HL["/tri-el-influence-v2/_next/static/media/1b99372b3eaef0c8-s.p.1gsd1jahc5dg_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/tri-el-influence-v2/_next/static/media/9e9f04e3c37952ab-s.p.0pan85mumqyf3.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/tri-el-influence-v2/_next/static/media/b2ea385cb5ae8625-s.p.1spbknb88wd48.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/tri-el-influence-v2/_next/static/media/daf789e4474d0d90-s.p.07wt1b-68kohk.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/tri-el-influence-v2/_next/static/media/newsreader_72pt_light-s.p.01cis-gwufj7j.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"privatnost","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"WUAhdLlTwBJvD0gIucGyR"}

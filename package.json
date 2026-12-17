@@ -1,0 +1,31 @@
+{
+  "name": "tri-el-influence",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx serve out",
+    "tokens": "node scripts/generate-tokens.cjs --config design/tokens.json -o app/tokens.css --palettes-out lib/palettes.json && node scripts/generate-icon.mjs",
+    "images": "node scripts/optimize-images.mjs",
+    "intro": "node scripts/intro-frames.mjs",
+    "deploy": "bash scripts/deploy.sh",
+    "izrezi": "swift scripts/izrezi.swift materijali/nove/izjava-mikrofoni.jpg materijali/izrezi/izjava-mikrofoni.png --erode 5 --feather 1.5"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.30",
+    "next": "^16.2.10",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^20.19.43",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3"
+  }
+}

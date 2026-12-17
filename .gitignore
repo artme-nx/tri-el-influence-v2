@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.DS_Store
+.env*.local
+.env
+# originali (do 6000 px) ostaju lokalno; optimizirane verzije su u public/img
+materijali/
+.playwright-mcp/
+
+# interni dokumenti (pravila mape: ne idu u repozitorij)
+ZADATAK.md
+ZADATAK_V2.md
+ODLUKE.md

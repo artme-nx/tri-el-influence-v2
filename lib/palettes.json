@@ -1,0 +1,37 @@
+{
+  "default": "a",
+  "list": [
+    {
+      "id": "a",
+      "name": "crna, vino i ruž",
+      "background": "#0A0708",
+      "foreground": "#F6F1EC",
+      "accent": "#E5126F",
+      "plane": "#2B0C1A"
+    },
+    {
+      "id": "b",
+      "name": "plava i narančasta",
+      "background": "#0A0C12",
+      "foreground": "#EEF2F6",
+      "accent": "#DB5227",
+      "plane": "#023661"
+    },
+    {
+      "id": "c",
+      "name": "crna, burgundy i bijela",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "accent": "#D30D25",
+      "plane": "#6D001A"
+    },
+    {
+      "id": "d",
+      "name": "crna, vino i vino (naglasak = pozadina PAŽNJE)",
+      "background": "#0A0708",
+      "foreground": "#F6F1EC",
+      "accent": "#CB4682",
+      "plane": "#2B0C1A"
+    }
+  ]
+}

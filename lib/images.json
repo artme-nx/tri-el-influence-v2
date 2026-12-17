@@ -1,0 +1,228 @@
+{
+ "feed-nastup-dvorana": {
+  "w": 768,
+  "h": 1366,
+  "widths": [
+   480,
+   720,
+   768
+  ]
+ },
+ "feed-panel-mikrofon": {
+  "w": 2571,
+  "h": 4570,
+  "widths": [
+   480,
+   720,
+   960
+  ]
+ },
+ "feed-panel-grupa": {
+  "w": 768,
+  "h": 1365,
+  "widths": [
+   480,
+   720,
+   768
+  ]
+ },
+ "feed-tim-backdrop": {
+  "w": 1992,
+  "h": 3541,
+  "widths": [
+   480,
+   720,
+   960
+  ]
+ },
+ "feed-konferencija": {
+  "w": 1504,
+  "h": 2673,
+  "widths": [
+   480,
+   720,
+   960
+  ]
+ },
+ "feed-pozornica-publika": {
+  "w": 750,
+  "h": 1334,
+  "widths": [
+   480,
+   720,
+   750
+  ]
+ },
+ "feed-izjava-mikrofoni": {
+  "w": 1928,
+  "h": 3427,
+  "widths": [
+   480,
+   720,
+   960
+  ]
+ },
+ "feed-ulica-setnja": {
+  "w": 3213,
+  "h": 5712,
+  "widths": [
+   480,
+   720,
+   960
+  ]
+ },
+ "intro-pozadina": {
+  "w": 2493,
+  "h": 1884,
+  "widths": [
+   1200,
+   1800
+  ]
+ },
+ "intro-kraj": {
+  "w": 1080,
+  "h": 1920,
+  "widths": [
+   540,
+   810,
+   1080
+  ]
+ },
+ "pozornica-publika": {
+  "w": 2000,
+  "h": 1334,
+  "widths": [
+   750,
+   1200,
+   1600,
+   2000
+  ]
+ },
+ "nastup-dvorana": {
+  "w": 1434,
+  "h": 896,
+  "widths": [
+   640,
+   1000,
+   1434
+  ]
+ },
+ "nastup-dvorana-mutno": {
+  "w": 1434,
+  "h": 896,
+  "widths": [
+   640
+  ]
+ },
+ "panel-fotelja": {
+  "w": 3541,
+  "h": 2213,
+  "widths": [
+   640,
+   1000,
+   1500
+  ]
+ },
+ "panel-fotelja-mutno": {
+  "w": 3541,
+  "h": 2213,
+  "widths": [
+   640
+  ]
+ },
+ "panel-grupa": {
+  "w": 1393,
+  "h": 871,
+  "widths": [
+   640,
+   1000,
+   1393
+  ]
+ },
+ "panel-grupa-mutno": {
+  "w": 1393,
+  "h": 871,
+  "widths": [
+   640
+  ]
+ },
+ "tim-backdrop": {
+  "w": 3648,
+  "h": 2280,
+  "widths": [
+   640,
+   1000,
+   1500
+  ]
+ },
+ "tim-backdrop-mutno": {
+  "w": 3648,
+  "h": 2280,
+  "widths": [
+   640
+  ]
+ },
+ "konferencija": {
+  "w": 3400,
+  "h": 2125,
+  "widths": [
+   640,
+   1000,
+   1500
+  ]
+ },
+ "konferencija-mutno": {
+  "w": 3400,
+  "h": 2125,
+  "widths": [
+   640
+  ]
+ },
+ "ulica-zebra": {
+  "w": 2268,
+  "h": 1418,
+  "widths": [
+   640,
+   1000,
+   1500
+  ]
+ },
+ "ulica-zebra-mutno": {
+  "w": 2268,
+  "h": 1418,
+  "widths": [
+   640
+  ]
+ },
+ "poster-izjava-mikrofoni": {
+  "w": 2303,
+  "h": 3070,
+  "widths": [
+   1200,
+   2000
+  ],
+  "formats": [
+   "webp"
+  ]
+ },
+ "poster-mikrofon-prozor": {
+  "w": 3634,
+  "h": 4544,
+  "widths": [
+   640,
+   1000,
+   1400,
+   1800,
+   2400
+  ]
+ },
+ "kontakt-kutija": {
+  "w": 1320,
+  "h": 1210,
+  "widths": [
+   640,
+   1000,
+   1320
+  ]
+ }
+}
